@@ -1,0 +1,12 @@
+{
+  "name": "docker-cloud-run-lab",
+  "version": "1.0.0",
+  "description": "Laboratorio de Docker + Google Cloud Run",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
